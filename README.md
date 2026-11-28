@@ -80,7 +80,7 @@ A non-immersive 3D virtual reality exploration game that brings Malaysian folklo
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=emyaChan&show_icons=true&hide_border=true&bg_color=FFF7F7&title_color=C75B63&text_color=594747&icon_color=C75B63&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emyaChan&layout=compact&hide_border=true&bg_color=FFF7F7&title_color=C75B63&text_color=594747" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emyaChan&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=FFF7F7&title_color=C75B63&text_color=594747" />
 
 </div>
 
